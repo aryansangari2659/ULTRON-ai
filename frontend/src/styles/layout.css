@@ -1,0 +1,80 @@
+/* =========================
+   DASHBOARD LAYOUT
+========================= */
+
+.dashboard {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar {
+  width: 300px;
+  flex-shrink: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 22px;
+
+  background: rgba(15, 23, 42, 0.72);
+
+  backdrop-filter: blur(20px);
+
+  border-right: 1px solid rgba(255,255,255,.08);
+
+  box-shadow:
+      0 0 40px rgba(0,229,255,.05);
+
+  z-index: 10;
+}
+
+/* =========================
+   MAIN CHAT AREA
+========================= */
+
+.chat-area {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 28px;
+
+  overflow: hidden;
+}
+
+/* =========================
+   CHAT WINDOW
+========================= */
+
+.chat-window {
+
+  flex: 1;
+
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+
+  padding-right: 10px;
+
+  scroll-behavior: smooth;
+
+}
+
+/* =========================
+   CHAT INPUT
+========================= */
+
+.chat-input {
+
+  margin-top: 20px;
+
+}

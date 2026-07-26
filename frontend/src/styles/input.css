@@ -1,0 +1,73 @@
+.chat-input{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+padding:16px;
+
+border-radius:20px;
+
+background:
+
+rgba(255,255,255,.05);
+
+backdrop-filter:
+
+blur(20px);
+
+border:
+
+1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 0 20px rgba(0,229,255,.05);
+
+}
+
+.chat-input textarea{
+
+flex:1;
+
+background:transparent;
+
+border:none;
+
+outline:none;
+
+resize:none;
+
+color:white;
+
+font-size:16px;
+
+max-height:220px;
+
+font-family:inherit;
+
+}
+
+.chat-input textarea::placeholder{
+
+color:#94A3B8;
+
+}
+
+.chat-input svg{
+
+cursor:pointer;
+
+transition:.25s;
+
+}
+
+.chat-input svg:hover{
+
+color:#00E5FF;
+
+transform:scale(1.12);
+
+}

@@ -1,0 +1,228 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar {
+
+  height: 78px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 0 30px;
+
+  background: rgba(6,12,24,0.78);
+
+  backdrop-filter: blur(18px);
+
+  border-bottom: 1px solid rgba(0,229,255,.15);
+
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+
+}
+
+.navbar-left{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+.navbar-logo {
+  width: 55px;
+  height: 55px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #00E5FF,
+    #0077ff
+  );
+
+  color: white;
+
+  box-shadow: 0 0 25px rgba(0,229,255,.45);
+
+  animation: logoGlow 3s infinite ease-in-out;
+
+  transition: .3s;
+}
+
+
+.navbar-right{
+
+display:flex;
+
+align-items:center;
+
+gap:18px;
+
+}
+
+.nav-icon{
+
+width:44px;
+
+height:44px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:50%;
+
+cursor:pointer;
+
+background:
+
+rgba(255,255,255,.05);
+
+transition:.25s;
+
+}
+
+.nav-icon:hover{
+
+transform:translateY(-3px);
+
+background:
+
+rgba(0,229,255,.15);
+
+color:#00E5FF;
+
+box-shadow:
+
+0 0 20px rgba(0,229,255,.25);
+
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  padding-left: 18px;
+
+  border-left: 1px solid rgba(255,255,255,.08);
+
+  transition: .3s;
+}
+
+.profile:hover {
+  transform: translateY(-2px);
+  color: #00E5FF;
+}
+
+.profile strong{
+
+display:block;
+
+font-size:15px;
+
+}
+
+.profile small{
+
+color:#94A3B8;
+
+font-size:12px;
+
+}
+.clock{
+    padding:8px 15px;
+
+    border-radius:14px;
+
+    background:
+        rgba(0,229,255,.08);
+
+    border:
+        1px solid rgba(0,229,255,.15);
+
+    color:#00E5FF;
+
+    font-weight:600;
+
+    font-size:14px;
+
+    letter-spacing:1px;
+
+    box-shadow:
+        inset 0 0 15px rgba(0,229,255,.08);
+}
+
+.navbar-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar-title h1 {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: white;
+}
+
+.navbar-title span {
+  font-size: 13px;
+  color: #94A3B8;
+  margin-top: 2px;
+}
+.ai-status{
+
+display:flex;
+
+align-items:center;
+
+gap:6px;
+
+color:#22C55E;
+
+font-size:12px;
+
+font-weight:600;
+
+animation:
+
+statusBlink 2s infinite;
+
+}
+@keyframes statusBlink{
+
+0%{
+
+opacity:1;
+
+}
+
+50%{
+
+opacity:.55;
+
+}
+
+100%{
+
+opacity:1;
+
+}
+
+}
+
+.navbar-logo:hover {
+  transform: rotate(12deg) scale(1.08);
+}

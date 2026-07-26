@@ -1,0 +1,36 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+backend/venv/
+
+# Environment variables
+.env
+*.env
+backend/.env
+
+# Uploads
+backend/uploads/
+
+# ==========================
+# Node
+# ==========================
+node_modules/
+frontend/node_modules/
+
+# Build
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

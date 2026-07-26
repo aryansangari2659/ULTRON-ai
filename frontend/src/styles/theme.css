@@ -1,0 +1,30 @@
+:root {
+  /* Background */
+  --bg-primary: #050816;
+  --bg-secondary: #0b1120;
+  --bg-card: rgba(17, 25, 40, 0.7);
+
+  /* Accent */
+  --accent: #00e5ff;
+  --accent-hover: #3cf0ff;
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+
+  /* Borders */
+  --border: rgba(255,255,255,.08);
+
+  /* Shadows */
+  --shadow:
+      0 10px 30px rgba(0,0,0,.35);
+
+  --glow:
+      0 0 20px rgba(0,229,255,.18);
+
+  /* Radius */
+  --radius:18px;
+
+  /* Animation */
+  --transition:.25s ease;
+}
